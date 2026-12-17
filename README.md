@@ -14,6 +14,12 @@ If you already have the offline Bible, extract **[Chapter-Titles.zip](https://gi
 
 For Scripture alone, use the [original reader](https://github.com/Orthodox-Life/audio-bible/releases/download/v1.0.0/Listen.html) or [original playlist](https://github.com/Orthodox-Life/audio-bible/releases/download/v1.0.0/Stream.m3u).
 
+## Standalone book titles
+
+Download [Book-Titles.zip](https://github.com/Orthodox-Life/audio-bible/releases/download/v1.1.0/Book-Titles.zip) (1.6 MB) for all 80 book names in the same voice as the readings. Hear [Genesis](https://cdn.orthodox.life/audio/tts/bible/v1/titles/GEN/715cec3a079d.mp3), [Psalms](https://cdn.orthodox.life/audio/tts/bible/v1/titles/PSA/151411688fb2.mp3) or [First Corinthians](https://cdn.orthodox.life/audio/tts/bible/v1/titles/1CO/1d4de2a98c16.mp3).
+
+For continuous listening, play `Titles/GEN.mp3` once before the 50 original Genesis tracks. The two title ZIPs can share a folder. The book clip `GEN.mp3` says “Genesis” and the chapter clip `GEN.1.mp3` says “Genesis One”. The chapter reader continues to use the numbered clips.
+
 ## Offline downloads
 
 Each ZIP works on its own. Extract it, then open the numbered HTML file to read along or the M3U playlist to play the audio. Keep the MP3 and Transcripts folders beside them.
@@ -35,20 +41,22 @@ The Old Testament uses the Brenton Septuagint with Septuagint Psalm numbering, i
 
 ## Manifests and transcripts
 
-[Download the complete data ZIP](https://github.com/Orthodox-Life/audio-bible/releases/download/v1.0.0/Transcripts.zip) or browse the files below. The [original release](https://github.com/Orthodox-Life/audio-bible/releases/tag/v1.0.0) holds the Scripture recordings. The [spoken titles release](https://github.com/Orthodox-Life/audio-bible/releases/tag/v1.1.0) adds 46 minutes 47 seconds of announcements. A Git clone includes the readers, playlists, transcripts and indexes.
+[Download the complete data ZIP](https://github.com/Orthodox-Life/audio-bible/releases/download/v1.0.0/Transcripts.zip) or browse the files below. The [original release](https://github.com/Orthodox-Life/audio-bible/releases/tag/v1.0.0) holds the Scripture recordings. The [spoken titles release](https://github.com/Orthodox-Life/audio-bible/releases/tag/v1.1.0) includes 1,364 chapter announcements and 80 standalone book names. A Git clone includes the readers, playlists, transcripts and indexes.
 
 | File | Contents |
 | --- | --- |
+| [bible-book-titles.json](bible-book-titles.json) | Standalone book names by reader ID, including word timings, audio keys and hashes. Also available on [Cloudflare](https://cdn.orthodox.life/audio/tts/bible/v1/titles/books.json). |
+| [Book-Titles.sha256](Book-Titles.sha256) · [BookTitleDownloads.sha256](BookTitleDownloads.sha256) | Checksums for the book name MP3s and their downloads. |
 | [bible-titles.json](bible-titles.json) | Spoken titles by chapter ID, including text, word times, duration in milliseconds, audio key and SHA-256. Also available on [Cloudflare](https://cdn.orthodox.life/audio/tts/bible/v1/titles/manifest.json). |
 | [Stream-with-Titles.m3u](Stream-with-Titles.m3u) · [Offline-with-Titles.m3u](Offline-with-Titles.m3u) | Alternating title and Scripture tracks in reading order. |
-| [Titles.sha256](Titles.sha256) · [TitleDownloads.sha256](TitleDownloads.sha256) | Checksums for the title MP3s and release downloads. |
+| [Titles.sha256](Titles.sha256) · [TitleDownloads.sha256](TitleDownloads.sha256) | Checksums for the chapter title MP3s and their downloads. |
 | [chapters.csv](chapters.csv) | One row per chapter in reading order, with its ZIP, local paths, streaming URL, duration and SHA-256 hashes. |
 | [bible-manifest.json](bible-manifest.json) | Original version 3 manifest with the voice, translation, source and audio hashes, sizes and object keys. Prefix each key with `https://cdn.orthodox.life/` to get its streaming URL. |
 | [audio.json](audio.json) | Compact playback index with compressed word positions used by the Orthodox Life reader. |
 | [Transcripts](Transcripts) | One JSON file per chapter with verse text and timing for 921,350 words. See [Genesis 1](Transcripts/GEN.1.words.json). |
 | [Downloads.sha256](Downloads.sha256) · [SHA256SUMS](SHA256SUMS) | SHA-256 checksums for the release downloads and individual MP3s, respectively. |
 
-To play a title, use `entries["GEN.1"].key` from the title manifest relative to `https://cdn.orthodox.life/`, or open `Titles/GEN.1.mp3` offline. Play the matching Scripture file next. Each file has its own clock. If you concatenate them without a gap, add the title’s `durationMs` to each Scripture timestamp. The original verse text, word offsets and MP3s are unchanged.
+For a standalone name use `entries["GEN"].key` in the book manifest. For a numbered announcement use `entries["GEN.1"].key` in the chapter title manifest. Resolve either key relative to `https://cdn.orthodox.life/`. Play the matching Scripture file next. Each file has its own clock. If you concatenate them without a gap, add the title’s `durationMs` to each Scripture timestamp. The original verse text, word offsets and MP3s are unchanged.
 
 For each word, `startMs` and `endMs` measure milliseconds from the beginning of the chapter. The text range starts at `start` and ends just before `end`, measured in UTF-16 code units within the verse. In JavaScript, use `verse.text.slice(word.start, word.end)`.
 
@@ -65,4 +73,7 @@ shasum -a 256 -c SHA256SUMS
 gh release download v1.1.0 --repo Orthodox-Life/audio-bible --pattern 'Chapter-Titles.zip'
 unzip -n Chapter-Titles.zip
 shasum -a 256 -c Titles.sha256
+gh release download v1.1.0 --repo Orthodox-Life/audio-bible --pattern 'Book-Titles.zip'
+unzip -n Book-Titles.zip
+shasum -a 256 -c Book-Titles.sha256
 ```

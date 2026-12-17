@@ -1,0 +1,1495 @@
+{
+  "schemaVersion": 1,
+  "dataset": "bible-book-titles",
+  "variant": {
+    "variantId": "16c35d6b",
+    "voiceId": "default-vsqqzcl3ni05loum4eovvw__design-voice-16c35d6b",
+    "modelId": "inworld-tts-2",
+    "audioEncoding": "MP3",
+    "sampleRateHertz": 48000,
+    "speakingRate": 1,
+    "deliveryMode": "STABLE",
+    "language": "AUTO",
+    "timestampType": "WORD"
+  },
+  "entries": {
+    "GEN": {
+      "text": "Genesis.",
+      "requestSha256": "bd838379adf3d5746b0b623fbfca0a20a963dd90598adf6e8fee5c6f3d54e11a",
+      "key": "audio/tts/bible/v1/titles/GEN/715cec3a079d.mp3",
+      "audioSha256": "715cec3a079d74503fa91760f9bf41fdfcd27a3d72d44c7fcc3c9f4b59ac40f9",
+      "bytes": 18816,
+      "durationMs": 1176,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 820
+        }
+      ]
+    },
+    "EXO": {
+      "text": "Exodus.",
+      "requestSha256": "4dbf5bffdbf47d714c9ee04eadbeec0e25dd4bfcc39155bdc923a578acd63e84",
+      "key": "audio/tts/bible/v1/titles/EXO/9fccc3327a58.mp3",
+      "audioSha256": "9fccc3327a58babb46ad67b33ad0883bc9b3241b3b8922b4bb048072b36e56ac",
+      "bytes": 18048,
+      "durationMs": 1128,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 790
+        }
+      ]
+    },
+    "LEV": {
+      "text": "Leviticus.",
+      "requestSha256": "a9842631823df52b01bd35124f3a5c3974742cb4e14979bc5367070267648197",
+      "key": "audio/tts/bible/v1/titles/LEV/0423589a7fa9.mp3",
+      "audioSha256": "0423589a7fa9f7ef17d11645e73a840d3c5dc1ce15b020013315cd3822925294",
+      "bytes": 19968,
+      "durationMs": 1248,
+      "words": [
+        {
+          "start": 0,
+          "end": 9,
+          "startMs": 0,
+          "endMs": 910
+        }
+      ]
+    },
+    "NUM": {
+      "text": "Numbers.",
+      "requestSha256": "c787d358a6f30d89405b45d52a789e1ee300d43e1d2374a74c9ca56bb434eb1c",
+      "key": "audio/tts/bible/v1/titles/NUM/f944be829a6b.mp3",
+      "audioSha256": "f944be829a6b44b62030b5da1e8870422ac8509fb2181c9925f49bdba370eb6b",
+      "bytes": 17280,
+      "durationMs": 1080,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 730
+        }
+      ]
+    },
+    "DEU": {
+      "text": "Deuteronomy.",
+      "requestSha256": "176a53fc52188ef95530df1a79d39d3dc5081353b904d7676171464e604d0e8a",
+      "key": "audio/tts/bible/v1/titles/DEU/91953a320c38.mp3",
+      "audioSha256": "91953a320c3867fa789a102dc7435c0717ad6d82092a7faad02d4686279969b5",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 11,
+          "startMs": 0,
+          "endMs": 860
+        }
+      ]
+    },
+    "JOS": {
+      "text": "Joshua.",
+      "requestSha256": "73a3927dbe2cc950d18d7a912aef656b4ba31f71381ed4a83da40a62930bb4fe",
+      "key": "audio/tts/bible/v1/titles/JOS/e9c5be6ce3ba.mp3",
+      "audioSha256": "e9c5be6ce3ba96d2db30bf5f801f6d955a8a44dab4d755e530f07099a29bbda9",
+      "bytes": 16512,
+      "durationMs": 1032,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 680
+        }
+      ]
+    },
+    "JDG": {
+      "text": "Judges.",
+      "requestSha256": "b5145b73893e05a6776690cd2a7edb679d44fc00b7675867b58b9de576f04aaa",
+      "key": "audio/tts/bible/v1/titles/JDG/d7c0e3efcf6a.mp3",
+      "audioSha256": "d7c0e3efcf6a9af6e0f8a39b4ffe3b2bf6dade43c0a15340e92ffc759a925b98",
+      "bytes": 16128,
+      "durationMs": 1008,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 670
+        }
+      ]
+    },
+    "RUT": {
+      "text": "Ruth.",
+      "requestSha256": "fd2198a759e84c515b378e175467e99e68f7acd983b71c382fa68602c80cea3a",
+      "key": "audio/tts/bible/v1/titles/RUT/e7d41ee400d1.mp3",
+      "audioSha256": "e7d41ee400d14caf36190036ea4bb8d861ebae4c7be4156fb8f2d7ec4424a849",
+      "bytes": 14208,
+      "durationMs": 888,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 530
+        }
+      ]
+    },
+    "1SA": {
+      "text": "First Samuel.",
+      "requestSha256": "565139deca683c48ddd5d367f0015f68ddaec8d53c42c1f996d7f3d2d5dec841",
+      "key": "audio/tts/bible/v1/titles/1SA/6b5d3f888981.mp3",
+      "audioSha256": "6b5d3f88898143f9cb8605da5d6cee5c269a5080699e6fd2347c73da880d7900",
+      "bytes": 24192,
+      "durationMs": 1512,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 490
+        },
+        {
+          "start": 6,
+          "end": 12,
+          "startMs": 490,
+          "endMs": 1200
+        }
+      ]
+    },
+    "2SA": {
+      "text": "Second Samuel.",
+      "requestSha256": "8d8073f497bb26d25e3f8e93192974b049e4eb31573721286d7a71715726ed2a",
+      "key": "audio/tts/bible/v1/titles/2SA/c526a655c773.mp3",
+      "audioSha256": "c526a655c773051eb73733f7f56224043909513642dff07d8d3bf034a56de74a",
+      "bytes": 23424,
+      "durationMs": 1464,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 510
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "startMs": 510,
+          "endMs": 1160
+        }
+      ]
+    },
+    "1KI": {
+      "text": "First Kings.",
+      "requestSha256": "d61eca3c248f884a0e50b0c35669f0cb2f1fa817e933c8f2aeb55cbbc41c2edc",
+      "key": "audio/tts/bible/v1/titles/1KI/1ae968b8cf17.mp3",
+      "audioSha256": "1ae968b8cf1755fc4d9abe2fcf5dbeeacb942c808e729d5cc8368ffd848ba978",
+      "bytes": 22656,
+      "durationMs": 1416,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "startMs": 380,
+          "endMs": 1070
+        }
+      ]
+    },
+    "2KI": {
+      "text": "Second Kings.",
+      "requestSha256": "26abec2d8e62468afc452676d5343532fe48b7173cf19d54ad0e70232a72d183",
+      "key": "audio/tts/bible/v1/titles/2KI/e5f7e7f4d58a.mp3",
+      "audioSha256": "e5f7e7f4d58a8435916c3228b51b8756ab5bb30133776388fdf963a369189134",
+      "bytes": 24192,
+      "durationMs": 1512,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "startMs": 500,
+          "endMs": 1160
+        }
+      ]
+    },
+    "1CH": {
+      "text": "First Chronicles.",
+      "requestSha256": "7a9912f7b43f921bba0dba84830a949b8080ece73a275bc5db11edec873180a9",
+      "key": "audio/tts/bible/v1/titles/1CH/2710add4bba5.mp3",
+      "audioSha256": "2710add4bba50dd76c87df8e85430155e1bdf0e587e9963e12305980bccca19d",
+      "bytes": 24576,
+      "durationMs": 1536,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "start": 6,
+          "end": 16,
+          "startMs": 380,
+          "endMs": 1190
+        }
+      ]
+    },
+    "2CH": {
+      "text": "Second Chronicles.",
+      "requestSha256": "d212c4536f3b6efd190dcb5704733e5a61f947149bf837c33410b1b5ff7d666a",
+      "key": "audio/tts/bible/v1/titles/2CH/f410bf870f7d.mp3",
+      "audioSha256": "f410bf870f7d60072a5538ef8f17382182237d5e78267f58d0eadfce8d5661c9",
+      "bytes": 26112,
+      "durationMs": 1632,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "startMs": 480,
+          "endMs": 1280
+        }
+      ]
+    },
+    "EZR": {
+      "text": "Ezra.",
+      "requestSha256": "09b73889d60c607331d5c2f26d38bcae2b21b0358ff93aff43d1eccd7037415e",
+      "key": "audio/tts/bible/v1/titles/EZR/c491b05b0cbe.mp3",
+      "audioSha256": "c491b05b0cbe7de6425522ab739f808d28d30e6b100a35f7545a52ac727bed19",
+      "bytes": 14592,
+      "durationMs": 912,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 550
+        }
+      ]
+    },
+    "NEH": {
+      "text": "Nehemiah.",
+      "requestSha256": "c62b4be790e96df98305ae4c785425492f6de00597d96f30dded430200e13cbd",
+      "key": "audio/tts/bible/v1/titles/NEH/f11c0c5d020e.mp3",
+      "audioSha256": "f11c0c5d020e650eb77443c96d4e7b775db278f9a7c3c7170e1dfc142f0e1876",
+      "bytes": 17664,
+      "durationMs": 1104,
+      "words": [
+        {
+          "start": 0,
+          "end": 8,
+          "startMs": 0,
+          "endMs": 770
+        }
+      ]
+    },
+    "JOB": {
+      "text": "Job.",
+      "requestSha256": "872ff6664e13fd6ef5aa5fb032b4582cc88ff8ec75cdecb4a088cab43ab55755",
+      "key": "audio/tts/bible/v1/titles/JOB/33e7b369b8f0.mp3",
+      "audioSha256": "33e7b369b8f0b95acb2ec90c995a18e4ec1307f08e8dd5d2e89a00fba12c0a45",
+      "bytes": 14592,
+      "durationMs": 912,
+      "words": [
+        {
+          "start": 0,
+          "end": 3,
+          "startMs": 0,
+          "endMs": 530
+        }
+      ]
+    },
+    "PSA": {
+      "text": "Psalms.",
+      "requestSha256": "246548f77d82bddc529e67000b0b0fae084c0ca599a315417f19c86e3eb20c42",
+      "key": "audio/tts/bible/v1/titles/PSA/151411688fb2.mp3",
+      "audioSha256": "151411688fb2a7463eef7946b123fbe28114a6d797f3a75501e63f85a46b5f2f",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 880
+        }
+      ]
+    },
+    "PRO": {
+      "text": "Proverbs.",
+      "requestSha256": "10a0b24d0c912bde1c220a91ea3a403db26f2e4e1998c7bf3c6cc4c72b0e3caf",
+      "key": "audio/tts/bible/v1/titles/PRO/7b1929df9be7.mp3",
+      "audioSha256": "7b1929df9be71ab7fb96990e275147886af8d978d2aec6bec236865c2072ed5c",
+      "bytes": 19968,
+      "durationMs": 1248,
+      "words": [
+        {
+          "start": 0,
+          "end": 8,
+          "startMs": 0,
+          "endMs": 900
+        }
+      ]
+    },
+    "ECC": {
+      "text": "Ecclesiastes.",
+      "requestSha256": "e8c9c33ee192f3ff1eb050efb248c080e27e51e2c3672a423d2c308ffb32788e",
+      "key": "audio/tts/bible/v1/titles/ECC/7e78d83ecbb6.mp3",
+      "audioSha256": "7e78d83ecbb60b7287da6a40576985e053be278134185433c63035384f6bc9aa",
+      "bytes": 25344,
+      "durationMs": 1584,
+      "words": [
+        {
+          "start": 0,
+          "end": 12,
+          "startMs": 0,
+          "endMs": 1220
+        }
+      ]
+    },
+    "SNG": {
+      "text": "Song of Songs.",
+      "requestSha256": "3b7bdbe6cced650d851c7c33b206d9510c5631736e5ddbd92a71c83bb64a8d03",
+      "key": "audio/tts/bible/v1/titles/SNG/f42a5a33b118.mp3",
+      "audioSha256": "f42a5a33b118da4d6171bcd56c12cb93849aeee6ca032c1bb587ac2fc2715ccb",
+      "bytes": 25728,
+      "durationMs": 1608,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 390
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "startMs": 390,
+          "endMs": 490
+        },
+        {
+          "start": 8,
+          "end": 13,
+          "startMs": 490,
+          "endMs": 1270
+        }
+      ]
+    },
+    "ISA": {
+      "text": "Isaiah.",
+      "requestSha256": "2be5b038474982aaf2763d9f0ef977c9d93cf5eea6de59d5fe0bbcabe0ec2b67",
+      "key": "audio/tts/bible/v1/titles/ISA/572ffc57918a.mp3",
+      "audioSha256": "572ffc57918a2653fc2957616152db18d0fea2ef821c330906c00121569bd19e",
+      "bytes": 16512,
+      "durationMs": 1032,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 690
+        }
+      ]
+    },
+    "JER": {
+      "text": "Jeremiah.",
+      "requestSha256": "47f31a8b9f8ba6fedd2931dca25f6f420526bdb706e8dc51de5061f3806586c4",
+      "key": "audio/tts/bible/v1/titles/JER/ba8b7773036b.mp3",
+      "audioSha256": "ba8b7773036b9aef84b811f02cafc97dd99a0f57267fa6ef6352649cee3846e3",
+      "bytes": 18432,
+      "durationMs": 1152,
+      "words": [
+        {
+          "start": 0,
+          "end": 8,
+          "startMs": 0,
+          "endMs": 790
+        }
+      ]
+    },
+    "LAM": {
+      "text": "Lamentations.",
+      "requestSha256": "ff34b38ce01d7d8d68bbf2b7cde3a2e809944630111c40f2a84f568d9c8626d6",
+      "key": "audio/tts/bible/v1/titles/LAM/f449fed26708.mp3",
+      "audioSha256": "f449fed26708e5a52bc782a4dff6986034925cd99d1a9c36fbce217b959d4f6f",
+      "bytes": 23424,
+      "durationMs": 1464,
+      "words": [
+        {
+          "start": 0,
+          "end": 12,
+          "startMs": 0,
+          "endMs": 1110
+        }
+      ]
+    },
+    "EZK": {
+      "text": "Ezekiel.",
+      "requestSha256": "484759024689541c64b28d95661312565d8caf8a99bc7e3aa9e5a70598591613",
+      "key": "audio/tts/bible/v1/titles/EZK/2a7c1eaceb4c.mp3",
+      "audioSha256": "2a7c1eaceb4caae83cc116352ef9c224b213a4b409cf3a0ce4d668990c402c44",
+      "bytes": 18048,
+      "durationMs": 1128,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 740
+        }
+      ]
+    },
+    "DAG": {
+      "text": "Daniel.",
+      "requestSha256": "fd2740d2ca65f859b487b2675b99325cc151b239816d63ab9b81fec8c21ca3a8",
+      "key": "audio/tts/bible/v1/titles/DAG/9f8c7a0e4370.mp3",
+      "audioSha256": "9f8c7a0e4370655dba5fbdfd4e926b8ce7ec0b7784d15a652ee675d552de08ee",
+      "bytes": 14976,
+      "durationMs": 936,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 530
+        }
+      ]
+    },
+    "HOS": {
+      "text": "Hosea.",
+      "requestSha256": "358ae30ee3d4aed3d36877d334e3b98f15fb3e33436151fdd154380137a6daf5",
+      "key": "audio/tts/bible/v1/titles/HOS/fb0c2648f5e6.mp3",
+      "audioSha256": "fb0c2648f5e6cf71537861967221e08ccda19c5abca70e9d3b7c3227446ccc0f",
+      "bytes": 15744,
+      "durationMs": 984,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 70,
+          "endMs": 470
+        }
+      ]
+    },
+    "JOL": {
+      "text": "Joel.",
+      "requestSha256": "c72cbd06c7a4ec6fdc93ccf1dc07eeadac7f4e7b9a8ad80521c9b1ec3d30639a",
+      "key": "audio/tts/bible/v1/titles/JOL/41126fad4106.mp3",
+      "audioSha256": "41126fad4106256923af50cff43f5ce01a5e94671e847e54da68c9149c2f2e1e",
+      "bytes": 14208,
+      "durationMs": 888,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 580
+        }
+      ]
+    },
+    "AMO": {
+      "text": "Amos.",
+      "requestSha256": "17fbb9084647c7fbf9d981ef67c31834a5b9186d7a6844d8ad47372495d9fccd",
+      "key": "audio/tts/bible/v1/titles/AMO/d802bc0eaf22.mp3",
+      "audioSha256": "d802bc0eaf223f0ca2a0406afe7b8052c114718a781086de50d66fd735615368",
+      "bytes": 16896,
+      "durationMs": 1056,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 720
+        }
+      ]
+    },
+    "OBA": {
+      "text": "Obadiah.",
+      "requestSha256": "328b8a17c96a8d0522e45aa3c99b27cc62d1466debbaba1cdc23701f228f9f69",
+      "key": "audio/tts/bible/v1/titles/OBA/a9ee7a10584f.mp3",
+      "audioSha256": "a9ee7a10584f8887df092e43029b09e0ee8f775a0b7beced9fd45e9560b3c521",
+      "bytes": 18048,
+      "durationMs": 1128,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 50,
+          "endMs": 760
+        }
+      ]
+    },
+    "JON": {
+      "text": "Jonah.",
+      "requestSha256": "3d9cdb2e96e937de81892ed237e8509cd4d93c49cca33a1965c66a5dc3fe91ac",
+      "key": "audio/tts/bible/v1/titles/JON/59ef1730ad25.mp3",
+      "audioSha256": "59ef1730ad25e5a89227cdc9c7ec466c2f0b67eab286d8dd0603b9e5d297a107",
+      "bytes": 13824,
+      "durationMs": 864,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 500
+        }
+      ]
+    },
+    "MIC": {
+      "text": "Micah.",
+      "requestSha256": "f2aaf84e6e368754e4a03118d69913a21f21d9d280818c9c7f8bdb49a8fac9e4",
+      "key": "audio/tts/bible/v1/titles/MIC/2d6e3e97f0f0.mp3",
+      "audioSha256": "2d6e3e97f0f01bf0031f7b574e771cba8e4d9a4ab74ec391e921da1d50ee89f7",
+      "bytes": 14976,
+      "durationMs": 936,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 610
+        }
+      ]
+    },
+    "NAM": {
+      "text": "Nahum.",
+      "requestSha256": "6921d14f6e15fbe69c5ca25698cb2042a97246efce31cc81382ca0c1f252b69d",
+      "key": "audio/tts/bible/v1/titles/NAM/0e7a541a2cc0.mp3",
+      "audioSha256": "0e7a541a2cc09c340f8f5a774a6452b6b638c04380fb54e152351467f612a6c8",
+      "bytes": 15744,
+      "durationMs": 984,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 620
+        }
+      ]
+    },
+    "HAB": {
+      "text": "Habakkuk.",
+      "requestSha256": "afa77ae5068f615378a323c5f4170e756b49670fb2fc9a314343b6a6b15182ba",
+      "key": "audio/tts/bible/v1/titles/HAB/460fb7adf1c9.mp3",
+      "audioSha256": "460fb7adf1c9ae46ff1bf9a5207a36632e8e6e5da8575af854a25d8f208e5c1a",
+      "bytes": 17664,
+      "durationMs": 1104,
+      "words": [
+        {
+          "start": 0,
+          "end": 8,
+          "startMs": 0,
+          "endMs": 760
+        }
+      ]
+    },
+    "ZEP": {
+      "text": "Zephaniah.",
+      "requestSha256": "28378e1aee6a48d20a304952ac1abea2802991443cdebedfb4b57b54c9ce893b",
+      "key": "audio/tts/bible/v1/titles/ZEP/7f356f7b778f.mp3",
+      "audioSha256": "7f356f7b778f19a9bac48757568a9e364d5f7d4538b55e8bcb3cd671a634c6ee",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 9,
+          "startMs": 0,
+          "endMs": 870
+        }
+      ]
+    },
+    "HAG": {
+      "text": "Haggai.",
+      "requestSha256": "d5aaee2834b376b730c3d3b1cf73dea7b396a002cc066d3a8abf4a32800e09d2",
+      "key": "audio/tts/bible/v1/titles/HAG/81f4fe4f8159.mp3",
+      "audioSha256": "81f4fe4f815927e4cb2b66864e4e7435b8c809f2ea9d661652e04fe3eaee5a6c",
+      "bytes": 15360,
+      "durationMs": 960,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 580
+        }
+      ]
+    },
+    "ZEC": {
+      "text": "Zechariah.",
+      "requestSha256": "3e984e846224cbed426220521ce5d700e45684b63f714b4e1d58fac93c2525fe",
+      "key": "audio/tts/bible/v1/titles/ZEC/47aece175f5d.mp3",
+      "audioSha256": "47aece175f5dc8fbdca2d27e01a1a31d0d37ad96e9ad2ffdd4ede22eca995902",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 9,
+          "startMs": 0,
+          "endMs": 890
+        }
+      ]
+    },
+    "MAL": {
+      "text": "Malachi.",
+      "requestSha256": "203ddb02417cc60899946de19095bb3a2a965038bdaf989aaac2b20e1699378d",
+      "key": "audio/tts/bible/v1/titles/MAL/98483fcf9c3d.mp3",
+      "audioSha256": "98483fcf9c3d159fa0410b12ce22a084ef42d88c0433782cdc91d04b7f8c1672",
+      "bytes": 17664,
+      "durationMs": 1104,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 750
+        }
+      ]
+    },
+    "TOB": {
+      "text": "Tobit.",
+      "requestSha256": "39527509a862ea1f30b44e4bdfe05c176831d08d4482bc6519074b30e7ce90df",
+      "key": "audio/tts/bible/v1/titles/TOB/541338db688e.mp3",
+      "audioSha256": "541338db688e7bdf32d5a0c38ee13ad6692514965f0a24c9461fa2f662865bb1",
+      "bytes": 15744,
+      "durationMs": 984,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 630
+        }
+      ]
+    },
+    "JDT": {
+      "text": "Judith.",
+      "requestSha256": "e7ae795407fdce0815751eaf925e78258c3aa72217f9402f4515d5362790db10",
+      "key": "audio/tts/bible/v1/titles/JDT/83027b4bd0a9.mp3",
+      "audioSha256": "83027b4bd0a95e6b438e9c45334c35ef6815cc353bbeb37dd408ef40f38a8ef0",
+      "bytes": 16512,
+      "durationMs": 1032,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 680
+        }
+      ]
+    },
+    "ESG": {
+      "text": "Esther.",
+      "requestSha256": "0b50e5b2ca58a7fb301528abc4946e599ef23f145582f213d87117b9d42a0966",
+      "key": "audio/tts/bible/v1/titles/ESG/ab7c51fe03ad.mp3",
+      "audioSha256": "ab7c51fe03ad7aced9712ea6d5f372adb18ccabd3077ed98882c3123e85932ad",
+      "bytes": 14592,
+      "durationMs": 912,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 570
+        }
+      ]
+    },
+    "WIS": {
+      "text": "Wisdom of Solomon.",
+      "requestSha256": "8f7ba8d1e8b078cb66bc0974fe14bd0c3fa655be670907806e53df887907dc18",
+      "key": "audio/tts/bible/v1/titles/WIS/f3c10be14b8f.mp3",
+      "audioSha256": "f3c10be14b8f5872baa0414a551b4698a9945ca890c6fc2d77862c05292f9c02",
+      "bytes": 25344,
+      "durationMs": 1584,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 470
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "startMs": 470,
+          "endMs": 570
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "startMs": 570,
+          "endMs": 1180
+        }
+      ]
+    },
+    "SIR": {
+      "text": "Sirach.",
+      "requestSha256": "f956a1f16a6d9969ec9656ec1206a21a7cea9976062801f0f6d85ee1e458ec86",
+      "key": "audio/tts/bible/v1/titles/SIR/b217bd8c97e1.mp3",
+      "audioSha256": "b217bd8c97e1b6836341f813238219d5e5b352170833f367b5a0e9970f8da411",
+      "bytes": 17280,
+      "durationMs": 1080,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 450
+        }
+      ]
+    },
+    "BAR": {
+      "text": "Baruch.",
+      "requestSha256": "843e9b21e5ed5d5c48cc126fc16ee10fd1e149fea732dca0af51f29375ffec2f",
+      "key": "audio/tts/bible/v1/titles/BAR/8fd4bc189a9d.mp3",
+      "audioSha256": "8fd4bc189a9db85799fdb1697b745657e1b6914ab17b8f5a01717cf898df02ce",
+      "bytes": 16512,
+      "durationMs": 1032,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 370
+        }
+      ]
+    },
+    "LJE": {
+      "text": "Letter of Jeremiah.",
+      "requestSha256": "decee65f250dab6d9c3341d2525b032f021b71e94f930fe84659d710ce3ba6b1",
+      "key": "audio/tts/bible/v1/titles/LJE/7930aa16c845.mp3",
+      "audioSha256": "7930aa16c8451f811d33c7aa87bc16a514887066d9a4b00c449b7656187e2aee",
+      "bytes": 26496,
+      "durationMs": 1656,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "startMs": 380,
+          "endMs": 470
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "startMs": 470,
+          "endMs": 1290
+        }
+      ]
+    },
+    "SUS": {
+      "text": "Susanna.",
+      "requestSha256": "f60b92a81430a9b6cd4efc9454aafc4b52d02ddcca20320b8eba3284d2322468",
+      "key": "audio/tts/bible/v1/titles/SUS/e69725e9e976.mp3",
+      "audioSha256": "e69725e9e976acea39aaebfeb1746dc122b0682c6fd35b42bee3f5cb216d3c49",
+      "bytes": 17280,
+      "durationMs": 1080,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 720
+        }
+      ]
+    },
+    "BEL": {
+      "text": "Bel and the Dragon.",
+      "requestSha256": "cd17079461a1b174564a663ff843d93068e145395ad1c3f9a8cc17a36ac3476e",
+      "key": "audio/tts/bible/v1/titles/BEL/a09f00cbaeb6.mp3",
+      "audioSha256": "a09f00cbaeb61b4863242461bd249645af1ef7b45e5b011672be888425784575",
+      "bytes": 33024,
+      "durationMs": 2064,
+      "words": [
+        {
+          "start": 0,
+          "end": 3,
+          "startMs": 0,
+          "endMs": 560
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "startMs": 900,
+          "endMs": 1060
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "startMs": 1060,
+          "endMs": 1130
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "startMs": 1130,
+          "endMs": 1740
+        }
+      ]
+    },
+    "1MA": {
+      "text": "First Maccabees.",
+      "requestSha256": "d1a3f1c32dca8503275c7567a57358c624fb0baeffb5debaeb23b87aec3b391d",
+      "key": "audio/tts/bible/v1/titles/1MA/1b6f8260915e.mp3",
+      "audioSha256": "1b6f8260915e153d5e7f0e5cce30d7f79e9d96060c4e58c721dd875ec7e119c1",
+      "bytes": 26112,
+      "durationMs": 1632,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "start": 6,
+          "end": 15,
+          "startMs": 420,
+          "endMs": 1280
+        }
+      ]
+    },
+    "2MA": {
+      "text": "Second Maccabees.",
+      "requestSha256": "80e53fbfcbbfffb8068e5a87da4c868d5e105ea5079e5dc64e4a6f45f942218e",
+      "key": "audio/tts/bible/v1/titles/2MA/c5b61faad81d.mp3",
+      "audioSha256": "c5b61faad81d66194cd48537f8231c2bdd4bd5bd227d41f03f755852e13087ef",
+      "bytes": 26112,
+      "durationMs": 1632,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 490
+        },
+        {
+          "start": 7,
+          "end": 16,
+          "startMs": 490,
+          "endMs": 1300
+        }
+      ]
+    },
+    "1ES": {
+      "text": "First Esdras.",
+      "requestSha256": "6f32e597cb05240931b37a10e13ed20d114b0fb592d198692b0c7a840c878bc9",
+      "key": "audio/tts/bible/v1/titles/1ES/954d60ba957b.mp3",
+      "audioSha256": "954d60ba957bd73866bda49418e559ef720f39890439d4fc561fc67b40392df3",
+      "bytes": 24192,
+      "durationMs": 1512,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 510
+        },
+        {
+          "start": 6,
+          "end": 12,
+          "startMs": 510,
+          "endMs": 1180
+        }
+      ]
+    },
+    "MAN": {
+      "text": "Prayer of Manasseh.",
+      "requestSha256": "9c7fca0a3e871048e53b4f8657f1defce358d9880e7be0c179bc8321a62ecb93",
+      "key": "audio/tts/bible/v1/titles/MAN/87e574581603.mp3",
+      "audioSha256": "87e57458160326e02105e507af28ea4143954be037644122c433e229699a87f8",
+      "bytes": 23808,
+      "durationMs": 1488,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 390
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "startMs": 390,
+          "endMs": 500
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "startMs": 500,
+          "endMs": 1160
+        }
+      ]
+    },
+    "3MA": {
+      "text": "Third Maccabees.",
+      "requestSha256": "91289ae4ca01f81db079fbede5fc49222b5ac8ae150ac90cd862a3340bf2f74c",
+      "key": "audio/tts/bible/v1/titles/3MA/9cf9492b206a.mp3",
+      "audioSha256": "9cf9492b206adab7a7894f15241f24cb667e43d5fa7df3657d50cdef8418a794",
+      "bytes": 26112,
+      "durationMs": 1632,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 430
+        },
+        {
+          "start": 6,
+          "end": 15,
+          "startMs": 430,
+          "endMs": 1290
+        }
+      ]
+    },
+    "4MA": {
+      "text": "Fourth Maccabees.",
+      "requestSha256": "621b6a30fcfc8c854ac8e6dde758595d3bd568f21849be1141db60feb9e824b6",
+      "key": "audio/tts/bible/v1/titles/4MA/9ea128e3de45.mp3",
+      "audioSha256": "9ea128e3de4522672de4b1abeb09be07fa3a0b6587417440649a1d226c1f8d02",
+      "bytes": 27264,
+      "durationMs": 1704,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 490
+        },
+        {
+          "start": 7,
+          "end": 16,
+          "startMs": 490,
+          "endMs": 1350
+        }
+      ]
+    },
+    "MAT": {
+      "text": "Matthew.",
+      "requestSha256": "cb317778298d2c93d49e2789f5583f87b397c9cbb341ffa8b1e3edecc4485d22",
+      "key": "audio/tts/bible/v1/titles/MAT/33fc809d473c.mp3",
+      "audioSha256": "33fc809d473cb9c559bf4c0ad8b43280a31db2db1986b3a17fee2c58303fb36b",
+      "bytes": 16896,
+      "durationMs": 1056,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 630
+        }
+      ]
+    },
+    "MRK": {
+      "text": "Mark.",
+      "requestSha256": "e30abbc0c311394e9ae5052d7c97ac86f56fe668f213871ae05d4de3751a6d08",
+      "key": "audio/tts/bible/v1/titles/MRK/770caaa32188.mp3",
+      "audioSha256": "770caaa32188717b4bfe411ee5249a9ed66ee744b851e5eb414d1b45459cbe04",
+      "bytes": 14976,
+      "durationMs": 936,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 590
+        }
+      ]
+    },
+    "LUK": {
+      "text": "Luke.",
+      "requestSha256": "4a3bfac638100cfeaba5b4143029bb424af3a030583009df0a00fa1ef7c020fb",
+      "key": "audio/tts/bible/v1/titles/LUK/010c5dda9ba4.mp3",
+      "audioSha256": "010c5dda9ba405bb31ea85374d6abb2d68e520ddc49f8ecee112673ffe84a5df",
+      "bytes": 14208,
+      "durationMs": 888,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 530
+        }
+      ]
+    },
+    "JHN": {
+      "text": "John.",
+      "requestSha256": "983ffb34b865bae9f45a87ab9f2e9dd12d3b497af18664e85bcf796983a733bc",
+      "key": "audio/tts/bible/v1/titles/JHN/c93d9c1d903f.mp3",
+      "audioSha256": "c93d9c1d903fede428731d077ea95ce263ea42c045843ef991891e68a1e469d7",
+      "bytes": 13056,
+      "durationMs": 816,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 480
+        }
+      ]
+    },
+    "ACT": {
+      "text": "Acts.",
+      "requestSha256": "256ca1a1990882a587fb7329a0757c56f19bff66e5187bb6586bb537ffa2f047",
+      "key": "audio/tts/bible/v1/titles/ACT/3de6b0abdd8d.mp3",
+      "audioSha256": "3de6b0abdd8dc11dfb4de72239a1d243dfb0aa81031578e2fb0e6b4a6ecb7c79",
+      "bytes": 16896,
+      "durationMs": 1056,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 690
+        }
+      ]
+    },
+    "ROM": {
+      "text": "Romans.",
+      "requestSha256": "fb5876bdf42ddad7c7a8fa204e7ddf55a331a07ae40edb047c36e50c7cec90b9",
+      "key": "audio/tts/bible/v1/titles/ROM/98606ba81329.mp3",
+      "audioSha256": "98606ba813297abf9d539693987bee4ac9c5b18c9630ac12dcdef63e07c763e0",
+      "bytes": 18816,
+      "durationMs": 1176,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 820
+        }
+      ]
+    },
+    "1CO": {
+      "text": "First Corinthians.",
+      "requestSha256": "19814d5f49080917643c1b6c3364915752802c50231671783753bda5505220bc",
+      "key": "audio/tts/bible/v1/titles/1CO/1d4de2a98c16.mp3",
+      "audioSha256": "1d4de2a98c16f65e1b0d5a05ac2343ae14811eca4bdeaf5dbc7ebedb79b7e828",
+      "bytes": 25728,
+      "durationMs": 1608,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 370
+        },
+        {
+          "start": 6,
+          "end": 17,
+          "startMs": 370,
+          "endMs": 1260
+        }
+      ]
+    },
+    "2CO": {
+      "text": "Second Corinthians.",
+      "requestSha256": "1ae4054db8d06bac19b7dd1aec0e3a821b41002bd07f5936396dc43df911af1b",
+      "key": "audio/tts/bible/v1/titles/2CO/62ccce170085.mp3",
+      "audioSha256": "62ccce1700856663991633cbff3b502ee6d0f8f807773bd4b3c9306627d0522a",
+      "bytes": 29952,
+      "durationMs": 1872,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 510
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "startMs": 510,
+          "endMs": 1530
+        }
+      ]
+    },
+    "GAL": {
+      "text": "Galatians.",
+      "requestSha256": "5e7f2ebfbd52b2f429e748ca874b49345028a58a4466f046cc5b3486b9d701a3",
+      "key": "audio/tts/bible/v1/titles/GAL/3303855dc56a.mp3",
+      "audioSha256": "3303855dc56afcbdd55714607f89c378ffa347e4541d59fe57868575ec44b1e1",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 9,
+          "startMs": 0,
+          "endMs": 900
+        }
+      ]
+    },
+    "EPH": {
+      "text": "Ephesians.",
+      "requestSha256": "481e5909364fe70b7973cfeb609ceec43c8420bc8e19bd930a86e51c28a98bfe",
+      "key": "audio/tts/bible/v1/titles/EPH/6b6e9d6602f9.mp3",
+      "audioSha256": "6b6e9d6602f9f1bc27c9417ac11c1ccd2c948e4f045b197eb018c7284b17660a",
+      "bytes": 20352,
+      "durationMs": 1272,
+      "words": [
+        {
+          "start": 0,
+          "end": 9,
+          "startMs": 0,
+          "endMs": 920
+        }
+      ]
+    },
+    "PHP": {
+      "text": "Philippians.",
+      "requestSha256": "f608a9a0730346fcb522ca7b5373e2ca54fca4073c15635ca8e7a7be5425a10a",
+      "key": "audio/tts/bible/v1/titles/PHP/4373a9608d2c.mp3",
+      "audioSha256": "4373a9608d2c84c6d08d57b0c07ae43329eeee639ac983b3a0b83963c655020f",
+      "bytes": 20736,
+      "durationMs": 1296,
+      "words": [
+        {
+          "start": 0,
+          "end": 11,
+          "startMs": 0,
+          "endMs": 940
+        }
+      ]
+    },
+    "COL": {
+      "text": "Colossians.",
+      "requestSha256": "46ea92abbbe3d066fe7ffb4e2730b6a892d21d046773857395779b22efeb3fd7",
+      "key": "audio/tts/bible/v1/titles/COL/d82ef6b42b08.mp3",
+      "audioSha256": "d82ef6b42b08e6f6ea3028870baf9a9928323bbd478caf055cd9b8e8d9854fa3",
+      "bytes": 19968,
+      "durationMs": 1248,
+      "words": [
+        {
+          "start": 0,
+          "end": 10,
+          "startMs": 0,
+          "endMs": 910
+        }
+      ]
+    },
+    "1TH": {
+      "text": "First Thessalonians.",
+      "requestSha256": "4417ff744d6f67108cd50245ba40da0da47e40ca3998b2dafddd72b9f55b2309",
+      "key": "audio/tts/bible/v1/titles/1TH/f231dc5c233c.mp3",
+      "audioSha256": "f231dc5c233cd1cc0cd382a71ad01d36d6997f7780fee19cd18b98c78b972602",
+      "bytes": 30336,
+      "durationMs": 1896,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 470
+        },
+        {
+          "start": 6,
+          "end": 19,
+          "startMs": 470,
+          "endMs": 1550
+        }
+      ]
+    },
+    "2TH": {
+      "text": "Second Thessalonians.",
+      "requestSha256": "e759fc56af9c267480e7bd3ff99a2b50561c280c7d440ae6e7aa885769e7690f",
+      "key": "audio/tts/bible/v1/titles/2TH/868031c5942c.mp3",
+      "audioSha256": "868031c5942c0c3d9c270859e15fc39df801331dfedcc61fc7b467339799ccb1",
+      "bytes": 29184,
+      "durationMs": 1824,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "start": 7,
+          "end": 20,
+          "startMs": 420,
+          "endMs": 1470
+        }
+      ]
+    },
+    "1TI": {
+      "text": "First Timothy.",
+      "requestSha256": "494e48ae2e931cdc649d286991dd13a5665d851e658c037b70d0d0200e81f07c",
+      "key": "audio/tts/bible/v1/titles/1TI/a6935f35d263.mp3",
+      "audioSha256": "a6935f35d26386a309eedbdfd4605944907b546b90ea8226d8958a0218b537f8",
+      "bytes": 22272,
+      "durationMs": 1392,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 430
+        },
+        {
+          "start": 6,
+          "end": 13,
+          "startMs": 430,
+          "endMs": 1070
+        }
+      ]
+    },
+    "2TI": {
+      "text": "Second Timothy.",
+      "requestSha256": "dfc790fe0ed9e877fed758f79bdc60ee48de3bc6f45529b3e7475458d5f3ccd8",
+      "key": "audio/tts/bible/v1/titles/2TI/d1a866fa89b1.mp3",
+      "audioSha256": "d1a866fa89b1b52bdee48eacd096ac30cba9d1a27465365f2df4876f50291e4d",
+      "bytes": 23424,
+      "durationMs": 1464,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 530
+        },
+        {
+          "start": 7,
+          "end": 14,
+          "startMs": 530,
+          "endMs": 1120
+        }
+      ]
+    },
+    "TIT": {
+      "text": "Titus.",
+      "requestSha256": "7d1889e4465018e37e16195d4018bd2f263f52efa72f7e739cc5f024506c1e6a",
+      "key": "audio/tts/bible/v1/titles/TIT/a61be8d8f4ea.mp3",
+      "audioSha256": "a61be8d8f4eaee0c90772b7d3dd5265b36148286a3b58ef458664554b4cea77d",
+      "bytes": 16896,
+      "durationMs": 1056,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 730
+        }
+      ]
+    },
+    "PHM": {
+      "text": "Philemon.",
+      "requestSha256": "3af1d58eaaf5d797b4f3b75406d5ae37d897601d078e3ca86f7f42cd8916f240",
+      "key": "audio/tts/bible/v1/titles/PHM/3d56e1467eab.mp3",
+      "audioSha256": "3d56e1467eabc4bae5c3e577a6c50f526890e191c7369223e2f3a0798b6f97b2",
+      "bytes": 17280,
+      "durationMs": 1080,
+      "words": [
+        {
+          "start": 0,
+          "end": 8,
+          "startMs": 0,
+          "endMs": 730
+        }
+      ]
+    },
+    "HEB": {
+      "text": "Hebrews.",
+      "requestSha256": "a3128a2c3f8839a0b034f924b6ce415b2cd4a2f9e785df5eca83c4fb9bafde46",
+      "key": "audio/tts/bible/v1/titles/HEB/f03d7a5f9dad.mp3",
+      "audioSha256": "f03d7a5f9dad403be137ad4416ac5f47af232e3de95d84986a20e556f9387dbc",
+      "bytes": 18048,
+      "durationMs": 1128,
+      "words": [
+        {
+          "start": 0,
+          "end": 7,
+          "startMs": 0,
+          "endMs": 790
+        }
+      ]
+    },
+    "JAS": {
+      "text": "James.",
+      "requestSha256": "816ac204a12e55d8d5d2931851a7e324aa344efd339ebf914fbee40b6b6ca40c",
+      "key": "audio/tts/bible/v1/titles/JAS/231af086bf1d.mp3",
+      "audioSha256": "231af086bf1d0c0d2bffe996a74e62bbc54e69f1bfc3d8b00a5965565df9422f",
+      "bytes": 16128,
+      "durationMs": 1008,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 680
+        }
+      ]
+    },
+    "1PE": {
+      "text": "First Peter.",
+      "requestSha256": "41ae50287f2905c18d63c55a327c3f300c8bea3a056d58f8cb27982e53fb409d",
+      "key": "audio/tts/bible/v1/titles/1PE/1e32441494f4.mp3",
+      "audioSha256": "1e32441494f4280a08e62fe4945a3f6cd1f5ac1bf1aafb2aca07873ac3333909",
+      "bytes": 19584,
+      "durationMs": 1224,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 330
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "startMs": 330,
+          "endMs": 870
+        }
+      ]
+    },
+    "2PE": {
+      "text": "Second Peter.",
+      "requestSha256": "66e38588b1cfd477a898eea1ea528c08ba7b80dbda9018f3a104108b33ac42bd",
+      "key": "audio/tts/bible/v1/titles/2PE/2b6e57fecbae.mp3",
+      "audioSha256": "2b6e57fecbaedcb3b8cf213aa84b25271ae742b3e1daac654e94fc70c3b69639",
+      "bytes": 20736,
+      "durationMs": 1296,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "startMs": 480,
+          "endMs": 960
+        }
+      ]
+    },
+    "1JN": {
+      "text": "First John.",
+      "requestSha256": "e4eeceb47b956372df0bdf8c0f3fafc413c7d0aeea0491ee1916ae6a3d4aa8e9",
+      "key": "audio/tts/bible/v1/titles/1JN/e2bfc3af181b.mp3",
+      "audioSha256": "e2bfc3af181b04626c17171874606773038384107400983e79594da113480419",
+      "bytes": 20736,
+      "durationMs": 1296,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "startMs": 480,
+          "endMs": 930
+        }
+      ]
+    },
+    "2JN": {
+      "text": "Second John.",
+      "requestSha256": "ed717e3df80cf8fd9d9517536681bcbc0e3142c4302e918c85e17da16a461267",
+      "key": "audio/tts/bible/v1/titles/2JN/026227fb5873.mp3",
+      "audioSha256": "026227fb58738ed295597b9bd1d769f21f2115fa6e99436a9b4628c31b9e4c3b",
+      "bytes": 21120,
+      "durationMs": 1320,
+      "words": [
+        {
+          "start": 0,
+          "end": 6,
+          "startMs": 0,
+          "endMs": 470
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "startMs": 470,
+          "endMs": 970
+        }
+      ]
+    },
+    "3JN": {
+      "text": "Third John.",
+      "requestSha256": "ac40b3ade72404792c832622e32d06ecafd9c92dcee879920e80868aaa4f8f57",
+      "key": "audio/tts/bible/v1/titles/3JN/c52b338de4ba.mp3",
+      "audioSha256": "c52b338de4bad6c1046c167b78ab9407f94e7a879f5875886d9aafd24a66db24",
+      "bytes": 19968,
+      "durationMs": 1248,
+      "words": [
+        {
+          "start": 0,
+          "end": 5,
+          "startMs": 0,
+          "endMs": 470
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "startMs": 470,
+          "endMs": 920
+        }
+      ]
+    },
+    "JUD": {
+      "text": "Jude.",
+      "requestSha256": "ae666698e7a7f924daf042fa2c17aaec8c1fdc1d5634b6910d7accd315a0d228",
+      "key": "audio/tts/bible/v1/titles/JUD/98b714de5a24.mp3",
+      "audioSha256": "98b714de5a24a1ec7e2e4f4745209bbb5e321226344a5f00f73f96674ab34472",
+      "bytes": 14208,
+      "durationMs": 888,
+      "words": [
+        {
+          "start": 0,
+          "end": 4,
+          "startMs": 0,
+          "endMs": 530
+        }
+      ]
+    },
+    "REV": {
+      "text": "Revelation.",
+      "requestSha256": "9f8e8ffaeec435c6efacb8e1b4ddcfd24b196cbb84f64679c4417af5003ddc45",
+      "key": "audio/tts/bible/v1/titles/REV/96670ab5fc0f.mp3",
+      "audioSha256": "96670ab5fc0ff6923c5a07b414b963073a616ecbc11d1b6257b2bd27b8c92c88",
+      "bytes": 19968,
+      "durationMs": 1248,
+      "words": [
+        {
+          "start": 0,
+          "end": 10,
+          "startMs": 0,
+          "endMs": 910
+        }
+      ]
+    }
+  }
+}
