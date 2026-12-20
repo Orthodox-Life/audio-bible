@@ -2,7 +2,9 @@
 
 **80 books · 1,364 chapters · 36,601 verses · 81 hours 20 minutes**
 
-[Browse all chapters](BOOKS.md) · [Listen to Genesis 1](https://cdn.orthodox.life/audio/tts/bible/v1/GEN.1/83f0e549333b-0f2c0d2e49af.mp3) · [Psalm 151](https://cdn.orthodox.life/audio/tts/bible/v1/PSA.151/ca0e54458db5-b6e2b0d65e06.mp3) · [John 1](https://cdn.orthodox.life/audio/tts/bible/v1/JHN.1/91f4b4ab69c3-30120f558cb7.mp3)
+Listen to the [Orthodox audio Bible in English](https://orthodox.life/app/bible/) for free, without an account. Open [Genesis 1](https://orthodox.life/app/bible/GEN/1/), tap the speaker, and choose **Follow along** to read as you listen.
+
+[Browse all chapters](BOOKS.md) · [Genesis 1 MP3](https://cdn.orthodox.life/audio/tts/bible/v1/GEN.1/83f0e549333b-0f2c0d2e49af.mp3) · [Psalm 151 MP3](https://cdn.orthodox.life/audio/tts/bible/v1/PSA.151/ca0e54458db5-b6e2b0d65e06.mp3) · [John 1 MP3](https://cdn.orthodox.life/audio/tts/bible/v1/JHN.1/91f4b4ab69c3-30120f558cb7.mp3)
 
 ## Listen with spoken chapter titles
 
